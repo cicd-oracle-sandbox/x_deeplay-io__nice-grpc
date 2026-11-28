@@ -1,0 +1,4 @@
+upstream: https://github.com/deeplay-io/nice-grpc
+commit: 1fda98f7a42863029d4983a5da3c1eb6aa275b5c
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
